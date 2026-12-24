@@ -1,0 +1,7 @@
+time=2026-12-21T11:20:56.056+05:30 level=INFO source=main.go:238 msg="starting windows_exporter" version=0.32.2 branch=HEAD revision=0e5e39ee01d484b18bde48be84511f4d9ff15fc3 goversion=go1.27.4 builddate=20261130-23:28:54 maxprocs=12
+time=2026-12-21T11:20:56.064+05:30 level=INFO source=main.go:428 msg="running as user" user=Kishore\KISHORE
+time=2026-12-21T11:20:56.718+05:30 level=INFO source=net.go:303 msg="nic/addresses collector is in an experimental state! The configuration and metrics may change in future. Please report any issues." collector=net
+time=2026-12-21T11:20:56.724+05:30 level=INFO source=main.go:304 msg="enabled collectors" collectors=cpu,logical_disk,memory,net,os,physical_disk,service,system
+time=2026-12-21T11:20:56.726+05:30 level=INFO source=main.go:326 msg="started windows_exporter" duration=671.6634ms
+time=2026-12-21T11:20:56.729+05:30 level=INFO source=tls_config.go:487 msg="Listening on" address=127.0.0.1:9182
+time=2026-12-21T11:20:56.730+05:30 level=INFO source=tls_config.go:489 msg="TLS is disabled." http2=false address=127.0.0.1:9182

@@ -1,0 +1,285 @@
+logger=settings t=2026-12-21T11:20:57.6845143+05:30 level=info msg="Starting Grafana" version=13.4.0 commit=e360c799eda31299e1a21c9c4054af28750ded35 branch=HEAD compiled=2026-12-08T01:50:17+05:30
+logger=settings t=2026-12-21T11:20:57.6875324+05:30 level=warn msg="Deprecation Notice: The [security]x_xss_protection setting is enabled, but it will be removed in a future major version. Support for it has been removed by browsers. Consider disabling it in the meantime and using [security]content_security_policy instead."
+logger=settings t=2026-12-21T11:20:57.6895343+05:30 level=info msg="Unified migration configs enforced" storage_type=unified target=[all]
+logger=settings t=2026-12-21T11:20:57.6895343+05:30 level=info msg="Enforcing mode 5 for resource in unified storage" resource=dashboards.dashboard.grafana.app
+logger=settings t=2026-12-21T11:20:57.6895343+05:30 level=info msg="Enforcing mode 5 for resource in unified storage" resource=stars.collections.grafana.app
+logger=settings t=2026-12-21T11:20:57.6895343+05:30 level=info msg="Enforcing mode 5 for resource in unified storage" resource=preferences.preferences.grafana.app
+logger=settings t=2026-12-21T11:20:57.6895343+05:30 level=info msg="Enforcing mode 5 for resource in unified storage" resource=playlists.playlist.grafana.app
+logger=settings t=2026-12-21T11:20:57.6910426+05:30 level=info msg="Enforcing mode 5 for resource in unified storage" resource=folders.folder.grafana.app
+logger=settings t=2026-12-21T11:20:57.6910426+05:30 level=info msg="Enforcing mode 5 for resource in unified storage" resource=shorturls.shorturl.grafana.app
+logger=settings t=2026-12-21T11:20:57.6922351+05:30 level=info msg="Config loaded from" file="C:\\Program Files\\GrafanaLabs\\grafana/conf/defaults.ini"
+logger=settings t=2026-12-21T11:20:57.6922351+05:30 level=info msg="Config overridden from command line" arg="paths.data=D:\\Rakshitha\\Cloud Monitoring Dashboard\\data\\grafana"
+logger=settings t=2026-12-21T11:20:57.6928419+05:30 level=info msg="Config overridden from command line" arg="paths.logs=D:\\Rakshitha\\Cloud Monitoring Dashboard\\logs"
+logger=settings t=2026-12-21T11:20:57.6928419+05:30 level=info msg="Config overridden from command line" arg="paths.plugins=D:\\Rakshitha\\Cloud Monitoring Dashboard\\data\\grafana\\plugins"
+logger=settings t=2026-12-21T11:20:57.6933806+05:30 level=info msg="Config overridden from command line" arg="paths.provisioning=D:\\Rakshitha\\Cloud Monitoring Dashboard\\grafana\\windows\\provisioning"
+logger=settings t=2026-12-21T11:20:57.6933806+05:30 level=info msg="Config overridden from Environment variable" var="GF_SERVER_HTTP_ADDR=127.0.0.1"
+logger=settings t=2026-12-21T11:20:57.693913+05:30 level=info msg="Config overridden from Environment variable" var="GF_SERVER_HTTP_PORT=3001"
+logger=settings t=2026-12-21T11:20:57.693913+05:30 level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_USER=admin"
+logger=settings t=2026-12-21T11:20:57.6944443+05:30 level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_PASSWORD=*********"
+logger=settings t=2026-12-21T11:20:57.6944443+05:30 level=info msg="Config overridden from Environment variable" var="GF_USERS_ALLOW_SIGN_UP=false"
+logger=settings t=2026-12-21T11:20:57.6944443+05:30 level=info msg=Target target=[all]
+logger=settings t=2026-12-21T11:20:57.6949825+05:30 level=info msg="Path Home" path="C:\\Program Files\\GrafanaLabs\\grafana"
+logger=settings t=2026-12-21T11:20:57.6949825+05:30 level=info msg="Path Data" path="D:\\Rakshitha\\Cloud Monitoring Dashboard\\data\\grafana"
+logger=settings t=2026-12-21T11:20:57.695516+05:30 level=info msg="Path Logs" path="D:\\Rakshitha\\Cloud Monitoring Dashboard\\logs"
+logger=settings t=2026-12-21T11:20:57.695516+05:30 level=info msg="Path Plugins" path="[D:\\Rakshitha\\Cloud Monitoring Dashboard\\data\\grafana\\plugins C:\\Program Files\\GrafanaLabs\\grafana\\data\\plugins-bundled]"
+logger=settings t=2026-12-21T11:20:57.695516+05:30 level=info msg="Path Provisioning" path="D:\\Rakshitha\\Cloud Monitoring Dashboard\\grafana\\windows\\provisioning"
+logger=settings t=2026-12-21T11:20:57.6960548+05:30 level=info msg="App mode production"
+logger=configprovider t=2026-12-21T11:20:57.6973101+05:30 level=info msg="Using default config provider"
+logger=featuremgmt t=2026-12-21T11:20:57.6983789+05:30 level=info msg=FeatureToggles alertRuleRestore=true alertingListViewV2=true alertingNavigationV2=true alertingNotificationHistory=true alertingRuleRecoverDeleted=true alertingTriage=true alertingUIUseBackendFilters=true alertingUIUseFullyCompatBackendFilters=true alertingUseNewSimplifiedRoutingHashAlgorithm=true annotationPermissionUpdate=true auditLoggingAppPlatform=true awsAsyncQueryCaching=true awsDatasourcesTempCredentials=true azureMonitorEnableUserAuth=true azureMonitorPrometheusExemplars=true azureResourcePickerUpdates=true cloudWatchCrossAccountQuerying=true cloudWatchNewLabelParsing=true cloudWatchRoundUpEndTime=true dashboardNewLayouts=true dashboardUndoRedo=true datasources.azureMonitorBatchAPI=true datasources.rejectProvisionedLBACRules=true disableScriptedDashboards=true enableSCIM=true feedbackButton=true flameGraph.tableNg=true grafana.announcementBannerDismissible=true grafana.dashboardAutoGridDefault=true grafana.dashboardGlobalVariables=true grafana.dashboardSettingsRedesign=true grafana.filterablePanels=true grafana.mobileEditDeprecation=true grafana.newPanelQueryErrorsUI=true grafana.recordedQueriesDisableCreate=true grafana.scenesFlickeringFix=true grafana.thresholdsInterpolation=true grafana.viewPanelPane=true grafanaAssistantInProfilesDrilldown=true inlineLogDetailsNoScrolls=true kubernetesAuthzTeamLBACRuleApi=true logsTablePanelNG=true lokiAlignedQuerySplitting=true lokiLabelNamesQueryApi=true lokiQuerySplitting=true newClickhouseConfigPageDesign=true onlyStoreActionSets=true otelLogsFormatting=true profilesHeatmap=true prometheusAzureOverrideAudience=true prometheusTypeMigration=true pyroscopeUTF8LabelNames=true queryEditorNext=true rawPrometheus.tableNg=true rememberUserOrgForSso=true renderAuthJWT=true sqlExpressions=true table.inspectDataTableNG=true useKubernetesShortURLsAPI=true useSessionStorageForRedirection=true
+logger=sqlstore t=2026-12-21T11:20:57.6989413+05:30 level=info msg="Connecting to DB" dbtype=sqlite3
+logger=sqlstore t=2026-12-21T11:20:57.6995039+05:30 level=info msg="Using SQLite driver" driver=modernc.org/sqlite
+logger=sqlstore t=2026-12-21T11:20:57.6995039+05:30 level=warn msg="SQLite database file has broader permissions than it should" path="D:\\Rakshitha\\Cloud Monitoring Dashboard\\data\\grafana\\grafana.db" mode=-rw-rw-rw- expected=-rw-r-----
+logger=migrator t=2026-12-21T11:20:57.7012171+05:30 level=info msg="Starting DB migrations"
+logger=migrator t=2026-12-21T11:20:57.7235154+05:30 level=info msg="migrations completed" performed=0 skipped=883 duration=2.0685ms
+logger=licensing t=2026-12-21T11:20:57.7255313+05:30 level=info msg="Validated license token" appURL=http://localhost:3001/ source=disk status=NotFound
+logger=secrets t=2026-12-21T11:20:57.7255313+05:30 level=info msg="Envelope encryption state" currentprovider=secretKey.v1
+logger=secret-migrator t=2026-12-21T11:20:57.726529+05:30 level=info msg="Starting DB migrations"
+logger=secret-migrator t=2026-12-21T11:20:57.7285421+05:30 level=info msg="migrations completed" performed=0 skipped=37 duration=505.4µs
+logger=resource-db t=2026-12-21T11:20:57.7298622+05:30 level=info msg="Using database section" db_type=sqlite3
+logger=accesscontrol t=2026-12-21T11:20:57.7314104+05:30 level=info msg="Starting migration to remove deprecated permissions" migration=removeDeprecatedPermissions
+logger=accesscontrol t=2026-12-21T11:20:57.7344271+05:30 level=info msg="Completed migration to remove deprecated permissions" migration=removeDeprecatedPermissions totalRemoved=0 duration=3.0167ms
+logger=plugin.angulardetectorsprovider.dynamic t=2026-12-21T11:20:57.8544147+05:30 level=info msg="Restored cache from database" duration=0s
+logger=plugin.store t=2026-12-21T11:20:57.9635161+05:30 level=info msg="Loading plugins..."
+logger=plugins.registration t=2026-12-21T11:20:58.2060288+05:30 level=info msg="Plugin registered" pluginId=elasticsearch pluginVersion=12.10.0
+logger=plugins.registration t=2026-12-21T11:20:58.2475233+05:30 level=info msg="Plugin registered" pluginId=grafana-advisor-app pluginVersion=1.1.4
+logger=plugins.external.registration t=2026-12-21T11:20:58.9079918+05:30 level=warn msg="Skipping External Service Registration. The feature is behind a feature toggle and needs to be enabled."
+logger=plugins.registration t=2026-12-21T11:20:58.9515186+05:30 level=info msg="Plugin registered" pluginId=grafana-assistant-app pluginVersion=2.2.6
+logger=plugins.registration t=2026-12-21T11:20:58.9520647+05:30 level=info msg="Plugin registered" pluginId=grafana-assistant-panel pluginVersion=2.2.6
+logger=plugins.registration t=2026-12-21T11:20:58.9526024+05:30 level=info msg="Plugin registered" pluginId=grafana-custom-visualization-panel pluginVersion=2.2.6
+logger=plugins.registration t=2026-12-21T11:20:58.9825216+05:30 level=info msg="Plugin registered" pluginId=grafana-assistantonboarding-app pluginVersion=2.1.21
+logger=plugins.registration t=2026-12-21T11:20:59.1912239+05:30 level=info msg="Plugin registered" pluginId=grafana-azure-monitor-datasource pluginVersion=13.2.0
+logger=plugins.registration t=2026-12-21T11:20:59.2825088+05:30 level=info msg="Plugin registered" pluginId=grafana-exploretraces-app pluginVersion=3.2.1
+logger=plugins.registration t=2026-12-21T11:20:59.3965952+05:30 level=info msg="Plugin registered" pluginId=grafana-lokiexplore-app pluginVersion=3.4.0
+logger=plugins.registration t=2026-12-21T11:20:59.4981314+05:30 level=info msg="Plugin registered" pluginId=grafana-metricsdrilldown-app pluginVersion=3.4.0
+logger=plugins.registration t=2026-12-21T11:20:59.6847398+05:30 level=info msg="Plugin registered" pluginId=grafana-postgresql-datasource pluginVersion=14.1.0
+logger=plugins.registration t=2026-12-21T11:20:59.7742283+05:30 level=info msg="Plugin registered" pluginId=grafana-pyroscope-app pluginVersion=3.2.2
+logger=plugins.registration t=2026-12-21T11:20:59.9139616+05:30 level=info msg="Plugin registered" pluginId=stackdriver pluginVersion=12.7.0
+logger=plugins.registration t=2026-12-21T11:21:00.5289648+05:30 level=info msg="Plugin registered" pluginId=canvas pluginVersion=13.4.1
+logger=plugins.registration t=2026-12-21T11:21:00.9847279+05:30 level=info msg="Plugin registered" pluginId=cloudwatch pluginVersion=12.11.5
+logger=plugins.registration t=2026-12-21T11:21:01.1288008+05:30 level=info msg="Plugin registered" pluginId=grafana-pyroscope-datasource pluginVersion=13.0.11
+logger=plugins.registration t=2026-12-21T11:21:01.3301024+05:30 level=info msg="Plugin registered" pluginId=influxdb pluginVersion=13.2.0
+logger=plugins.registration t=2026-12-21T11:21:01.4679851+05:30 level=info msg="Plugin registered" pluginId=jaeger pluginVersion=13.0.9
+logger=plugins.registration t=2026-12-21T11:21:01.6725702+05:30 level=info msg="Plugin registered" pluginId=loki pluginVersion=13.2.6
+logger=plugins.registration t=2026-12-21T11:21:01.8981478+05:30 level=info msg="Plugin registered" pluginId=mssql pluginVersion=13.1.0
+logger=plugins.registration t=2026-12-21T11:21:02.0865616+05:30 level=info msg="Plugin registered" pluginId=mysql pluginVersion=13.1.8
+logger=plugins.registration t=2026-12-21T11:21:02.2236641+05:30 level=info msg="Plugin registered" pluginId=opentsdb pluginVersion=13.0.9
+logger=plugins.registration t=2026-12-21T11:21:02.5502326+05:30 level=info msg="Plugin registered" pluginId=prometheus pluginVersion=13.3.2
+logger=plugins.registration t=2026-12-21T11:21:02.8257541+05:30 level=info msg="Plugin registered" pluginId=tempo pluginVersion=13.5.1
+logger=plugins.registration t=2026-12-21T11:21:02.9517428+05:30 level=info msg="Plugin registered" pluginId=zipkin pluginVersion=12.4.13
+logger=plugin.store t=2026-12-21T11:21:02.9529215+05:30 level=info msg="Plugins loaded" count=58 duration=4.9894054s
+logger=resource-db t=2026-12-21T11:21:02.9555063+05:30 level=info msg="Initializing Resource DB" db_type=sqlite3 open_conn=0 in_use_conn=0 idle_conn=0 max_open_conn=0
+logger=resource-migrator t=2026-12-21T11:21:02.9566002+05:30 level=info msg="Starting DB migrations"
+logger=resource-migrator t=2026-12-21T11:21:02.9652305+05:30 level=info msg="migrations completed" performed=0 skipped=57 duration=0s
+t=2026-12-21T11:21:02.966783+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:02.966783+05:30 msg="Using channel notifier" logger=sql-resource-server
+t=2026-12-21T11:21:02.9675737+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:02.9675737+05:30 msg="starting garbage collection loop" logger=sql-resource-server dry_run=false
+logger=bleve-backend namespace=default group=advisor.grafana.app resource=checktypes reason=init t=2026-12-21T11:21:02.9741563+05:30 level=info msg="Building index using memory"
+logger=resource-search namespace=default group=advisor.grafana.app resource=checktypes t=2026-12-21T11:21:02.9807339+05:30 level=info msg="Listed documents for index" documents=map[advisor.grafana.app/checktypes:6]
+logger=bleve-backend namespace=default group=advisor.grafana.app resource=checktypes reason=init t=2026-12-21T11:21:02.9840718+05:30 level=info msg="Finished building index" elapsed=9.3883ms listRV=1797831860255993
+logger=bleve-backend namespace=default group=advisor.grafana.app resource=checktypes reason=init t=2026-12-21T11:21:02.9846135+05:30 level=info msg="Storing index in cache" key="{Namespace:default Group:advisor.grafana.app Resource:checktypes}" expiration=2026-12-21T11:31:02.9846135+05:30
+logger=resource-search t=2026-12-21T11:21:02.9851324+05:30 level=info msg="search index initialized" duration_secs=0 total_docs=6
+logger=storage.unified.migrations t=2026-12-21T11:21:02.9884801+05:30 level=info msg="Running migrations for unified storage"
+logger=storage.unified.migrations t=2026-12-21T11:21:02.9890354+05:30 level=info msg="Migration is disabled in config, skipping" migration=librarypanels
+logger=storage.unified.migrations t=2026-12-21T11:21:02.9890354+05:30 level=info msg="Migration is disabled in config, skipping" migration=snapshots
+logger=storage.unified.migrations t=2026-12-21T11:21:02.9900434+05:30 level=info msg="Migration is disabled in config, skipping" migration=datasource
+logger=storage.unified.migrations t=2026-12-21T11:21:02.9900434+05:30 level=info msg="Migration is disabled in config, skipping" migration=querycacheconfigs
+logger=unifiedstorage-migrator t=2026-12-21T11:21:02.9900434+05:30 level=info msg="Starting DB migrations"
+logger=unifiedstorage-migrator t=2026-12-21T11:21:02.991765+05:30 level=info msg="migrations completed" performed=0 skipped=6 duration=0s
+logger=storage.unified.migrations t=2026-12-21T11:21:02.9927776+05:30 level=info msg="Unified storage migrations completed successfully"
+logger=caching.service t=2026-12-21T11:21:03.0003266+05:30 level=info msg="Caching service is disabled"
+logger=live.push_http t=2026-12-21T11:21:03.0223379+05:30 level=info msg="Live Push Gateway initialization"
+logger=ngalert.notifier t=2026-12-21T11:21:03.0271018+05:30 level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.notifier component=alertmanager orgID=1 t=2026-12-21T11:21:03.0281045+05:30 level=info msg="Applying new configuration to Alertmanager" configHash="{685313548110967722 17573473166989477023 10653376394949016616 1343157387507078592 10278876130067529486 4613426124549341787 5144611013662998819}"
+logger=ngalert.notifier t=2026-12-21T11:21:03.0291006+05:30 level=info component=alertmanager orgID=1 msg="template definitions loaded" mimir=0 grafana=0 total=0 maxTemplateOutput=10485760
+logger=ngalert.writer t=2026-12-21T11:21:03.0376456+05:30 level=info msg="Setting up remote write using data sources" timeout=10s default_datasource_uid=
+logger=ngalert.state.manager.persist t=2026-12-21T11:21:03.0387185+05:30 level=info msg="Using sync rule state persister"
+logger=query_data t=2026-12-21T11:21:03.0409278+05:30 level=info msg="Query Service initialization"
+logger=annotation.app t=2026-12-21T11:21:03.0429628+05:30 level=info msg="Annotation cleanup disabled (no retention TTL configured)"
+logger=scim-registry-setup t=2026-12-21T11:21:03.0635435+05:30 level=info msg="Successfully created K8s client; dynamic SCIM configuration enabled."
+logger=scim-registry-setup t=2026-12-21T11:21:03.0641453+05:30 level=info msg="Registered SCIM usage stats collector."
+logger=infra.usagestats.collector t=2026-12-21T11:21:03.0647516+05:30 level=info msg="registering usage stat providers" usageStatsProvidersLen=3
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:03.6523013+05:30 level=info msg=starting module=*sqlstore.SQLStore
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:03.6543161+05:30 level=info msg=starting module=tracing
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:03.6543161+05:30 level=info msg=starting module=grafana-apiserver
+logger=grafana-apiserver t=2026-12-21T11:21:04.5383239+05:30 level=info msg="Adding GroupVersion dashboard.grafana.app v2 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5428221+05:30 level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5445053+05:30 level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5462448+05:30 level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5474096+05:30 level=info msg="Adding GroupVersion dashboard.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5486958+05:30 level=info msg="Adding GroupVersion dashboard.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5516482+05:30 level=info msg="Adding GroupVersion iam.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5533056+05:30 level=info msg="Adding GroupVersion preferences.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5538554+05:30 level=info msg="Adding GroupVersion preferences.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5560581+05:30 level=info msg="Adding GroupVersion queries.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5576952+05:30 level=info msg="Adding GroupVersion queries.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5599296+05:30 level=info msg="Adding GroupVersion sandboxsettings.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.567253+05:30 level=info msg="Adding GroupVersion provisioning.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5700487+05:30 level=info msg="Adding GroupVersion provisioning.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5718146+05:30 level=info msg="Adding GroupVersion userstorage.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.572828+05:30 level=info msg="Adding GroupVersion collections.grafana.app v1alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.5743951+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5743951+05:30 msg="Zanzana is not enabled; skipping folder propagation hooks"
+t=2026-12-21T11:21:04.5743951+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5743951+05:30 msg="Zanzana is not enabled; skipping folder propagation hooks"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5774075+05:30 level=info msg="Adding GroupVersion folder.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5786819+05:30 level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5796822+05:30 level=info msg="Skipping API folder.grafana.app/v1alpha1 because it has no resources."
+logger=grafana-apiserver t=2026-12-21T11:21:04.5821966+05:30 level=info msg="Adding GroupVersion playlist.grafana.app v1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5839916+05:30 level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.5845588+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5845588+05:30 msg="Installed APIs for app" app=playlist
+logger=grafana-apiserver t=2026-12-21T11:21:04.5879923+05:30 level=info msg="Adding GroupVersion plugins.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.5891672+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5891672+05:30 msg="Installed APIs for app" app=plugins
+logger=grafana-apiserver t=2026-12-21T11:21:04.5909132+05:30 level=info msg="Adding GroupVersion example.grafana.app v1alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.5926254+05:30 level=info msg="Adding GroupVersion example.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.5931856+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5931856+05:30 msg="Installed APIs for app" app=example
+logger=grafana-apiserver t=2026-12-21T11:21:04.5937469+05:30 level=info msg="Skipping API quotas.grafana.app/v0alpha1 because it has no resources."
+logger=grafana-apiserver t=2026-12-21T11:21:04.5948543+05:30 level=info msg="Adding GroupVersion quotas.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.5954315+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5954315+05:30 msg="Installed APIs for app" app=quotas
+logger=storage.unified.migrations t=2026-12-21T11:21:04.5970944+05:30 level=info msg="Resolved storage mode from migration log" resource=shorturls.shorturl.grafana.app mode=unified
+logger=grafana-apiserver t=2026-12-21T11:21:04.5987301+05:30 level=info msg="Adding GroupVersion shorturl.grafana.app v1beta1 to ResourceManager"
+t=2026-12-21T11:21:04.5998281+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.5998281+05:30 msg="Installed APIs for app" app=shorturl
+logger=grafana-apiserver t=2026-12-21T11:21:04.6052478+05:30 level=info msg="Adding GroupVersion rules.alerting.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.6075601+05:30 level=info msg="Adding GroupVersion rules.alerting.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.608669+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.608669+05:30 msg="Installed APIs for app" app=alerting
+logger=grafana-apiserver t=2026-12-21T11:21:04.6138017+05:30 level=info msg="Adding GroupVersion notifications.alerting.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-21T11:21:04.6168827+05:30 level=info msg="Adding GroupVersion notifications.alerting.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.617895+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.6168827+05:30 msg="Installed APIs for app" app=alerting-notifications
+logger=grafana-apiserver t=2026-12-21T11:21:04.6198922+05:30 level=info msg="Adding GroupVersion advisor.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.6215271+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.6215271+05:30 msg="Installed APIs for app" app=advisor
+logger=grafana-apiserver t=2026-12-21T11:21:04.6235343+05:30 level=info msg="Adding GroupVersion historian.alerting.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.6245344+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.6245344+05:30 msg="Installed APIs for app" app=alerting-historian
+logger=grafana-apiserver t=2026-12-21T11:21:04.6255368+05:30 level=info msg="Skipping API dashvalidator.grafana.app/v1alpha1 because it has no resources."
+logger=grafana-apiserver t=2026-12-21T11:21:04.6260566+05:30 level=info msg="Adding GroupVersion dashvalidator.grafana.app v1alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.6270704+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.6270704+05:30 msg="Installed APIs for app" app=dashvalidator
+logger=grafana-apiserver t=2026-12-21T11:21:04.6293063+05:30 level=info msg="Adding GroupVersion dashboardtemplates.grafana.app v1alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.6303025+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.6303025+05:30 msg="Installed APIs for app" app=dashboardtemplates
+logger=grafana-apiserver t=2026-12-21T11:21:04.6323019+05:30 level=info msg="Adding GroupVersion comments.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-21T11:21:04.6323019+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:04.6323019+05:30 msg="Installed APIs for app" app=comments
+t=2026-12-21T11:21:05.5794979+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5794979+05:30 msg="App initialized" app=playlist
+t=2026-12-21T11:21:05.5794979+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5794979+05:30 msg="App initialized" app=quotas
+t=2026-12-21T11:21:05.5794979+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5794979+05:30 msg="Initialized dashvalidator app" app=dashvalidator numValidators=1
+t=2026-12-21T11:21:05.5794979+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5794979+05:30 msg="App initialized" app=example
+t=2026-12-21T11:21:05.5794979+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5794979+05:30 msg="App initialized" app=plugins
+t=2026-12-21T11:21:05.5805124+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5805124+05:30 msg="App initialized" app=alerting-historian
+t=2026-12-21T11:21:05.5805124+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5805124+05:30 msg="App initialized" app=shorturl
+t=2026-12-21T11:21:05.5805124+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5805124+05:30 msg="App initialized" app=dashboardtemplates
+t=2026-12-21T11:21:05.5805124+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5805124+05:30 msg="App initialized" app=alerting-notifications
+t=2026-12-21T11:21:05.5805124+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5805124+05:30 msg="App initialized" app=advisor
+t=2026-12-21T11:21:05.5805124+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5805124+05:30 msg="App initialized" app=comments
+t=2026-12-21T11:21:05.5825155+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5825155+05:30 msg="App initialized" app=dashvalidator
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5958501+05:30 level=info msg=starting module=provisioning-connection-controller
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=router
+t=2026-12-21T11:21:05.5971144+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5958501+05:30 msg="App initialized" app=alerting
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=plugins.store
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=provisioning-jobs
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=provisioning-bootstrap
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=provisioning-usage-stats
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=provisioning-repository-controller
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.5971144+05:30 level=info msg=starting module=provisioning-job-queue
+t=2026-12-21T11:21:05.5971144+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5971144+05:30 msg="starting in-process operator" logger=provisioning-connection-controller operator=provisioning-connection-controller
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.598115+05:30 level=info msg=starting module=plugin.backgroundinstaller
+t=2026-12-21T11:21:05.5991181+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5991181+05:30 msg="starting in-process operator" logger=provisioning-job-controller operator=provisioning-jobs
+t=2026-12-21T11:21:05.5991181+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.5991181+05:30 msg="starting provisioning service" service=provisioning-bootstrap
+t=2026-12-21T11:21:05.6001178+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6001178+05:30 msg="starting provisioning service" service=provisioning-usage-stats
+t=2026-12-21T11:21:05.6011221+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6001178+05:30 msg="starting in-process operator" logger=provisioning-jobqueue-controller operator=provisioning-job-queue
+logger=plugin.backgroundinstaller t=2026-12-21T11:21:05.6016377+05:30 level=info msg="Plugins installed" plugins=[]
+t=2026-12-21T11:21:05.6016377+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6016377+05:30 msg="history cleanup enabled" logger=provisioning-job-controller expiration=10m0s
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6041663+05:30 level=info msg=starting module=provisioning
+logger=plugin.backgroundinstaller t=2026-12-21T11:21:05.6041663+05:30 level=info msg="Installing plugins" plugins="[{ID:grafana-postgresql-datasource Version: URL:} {ID:grafana-metricsdrilldown-app Version: URL:} {ID:influxdb Version: URL:} {ID:zipkin Version: URL:} {ID:grafana-pyroscope-datasource Version: URL:} {ID:grafana-assistant-app Version: URL:} {ID:elasticsearch Version: URL:} {ID:opentsdb Version: URL:} {ID:grafana-advisor-app Version: URL:} {ID:grafana-lokiexplore-app Version: URL:} {ID:mssql Version: URL:} {ID:tempo Version: URL:} {ID:loki Version: URL:} {ID:prometheus Version: URL:} {ID:stackdriver Version: URL:} {ID:cloudwatch Version: URL:} {ID:grafana-assistantonboarding-app Version: URL:} {ID:grafana-pyroscope-app Version: URL:} {ID:grafana-exploretraces-app Version: URL:} {ID:mysql Version: URL:} {ID:grafana-azure-monitor-datasource Version: URL:} {ID:jaeger Version: URL:}]"
+t=2026-12-21T11:21:05.6041663+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6041663+05:30 msg="operator is ready" logger=provisioning-job-controller operator=provisioning-jobs
+t=2026-12-21T11:21:05.6041663+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6041663+05:30 msg="start concurrent job driver" logger=concurrent-job-driver num_drivers=3 job_timeout=20m0s lease_renewal_interval=20s
+t=2026-12-21T11:21:05.6051702+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6051702+05:30 msg="starting in-process operator" logger=provisioning-repo-controller operator=provisioning-repository-controller
+t=2026-12-21T11:21:05.6051702+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.6051702+05:30 msg="starting job cleanup controller" logger=job-cleanup-controller cleanup_interval=3m0s expiry=1m0s
+logger=provisioning.plugins t=2026-12-21T11:21:05.6337963+05:30 level=error msg="Failed to read plugin provisioning files from directory" path="D:\\Rakshitha\\Cloud Monitoring Dashboard\\grafana\\windows\\provisioning\\plugins" error="open D:\\Rakshitha\\Cloud Monitoring Dashboard\\grafana\\windows\\provisioning\\plugins: The system cannot find the file specified."
+logger=provisioning.alerting t=2026-12-21T11:21:05.6349128+05:30 level=error msg="can't read alerting provisioning files from directory" path="D:\\Rakshitha\\Cloud Monitoring Dashboard\\grafana\\windows\\provisioning\\alerting" error="open D:\\Rakshitha\\Cloud Monitoring Dashboard\\grafana\\windows\\provisioning\\alerting: The system cannot find the file specified."
+logger=provisioning.alerting t=2026-12-21T11:21:05.635483+05:30 level=info msg="starting to provision alerting"
+logger=provisioning.alerting t=2026-12-21T11:21:05.6360388+05:30 level=info msg="finished to provision alerting"
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards reason=search t=2026-12-21T11:21:05.6515262+05:30 level=info msg="Building index using memory"
+logger=resource-search namespace=default group=dashboard.grafana.app resource=dashboards t=2026-12-21T11:21:05.6610225+05:30 level=info msg="Listed documents for index" documents=map[dashboard.grafana.app/dashboards:1]
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards reason=search t=2026-12-21T11:21:05.6635504+05:30 level=info msg="Finished building index" elapsed=10.9319ms listRV=1797831860509019
+logger=bleve-backend namespace=default group=dashboard.grafana.app resource=dashboards reason=search t=2026-12-21T11:21:05.6650868+05:30 level=info msg="Storing index in cache" key="{Namespace:default Group:dashboard.grafana.app Resource:dashboards}" expiration=2026-12-21T11:31:05.6650868+05:30
+logger=provisioning.dashboard t=2026-12-21T11:21:05.6727195+05:30 level=info msg="starting to provision dashboards"
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=search t=2026-12-21T11:21:05.6798062+05:30 level=info msg="Building index using memory"
+logger=resource-search namespace=default group=folder.grafana.app resource=folders t=2026-12-21T11:21:05.6849297+05:30 level=info msg="Listed documents for index" documents=map[folder.grafana.app/folders:1]
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=search t=2026-12-21T11:21:05.6872938+05:30 level=info msg="Finished building index" elapsed=6.9275ms listRV=1797831860468987
+logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=search t=2026-12-21T11:21:05.6878463+05:30 level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2026-12-21T11:31:05.6878463+05:30
+logger=provisioning.dashboard t=2026-12-21T11:21:05.6947985+05:30 level=info msg="finished to provision dashboards"
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*rendering.RenderingService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*service.RenewalService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*analytics.Meta
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*manager.ServiceAccountsService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*metric.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*metricsservice.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*report.Report
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*summaries.Summaries
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*vault.KeyStore
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*caching.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*variablesmigrate.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*cleanup.CleanUpService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*dynamic.KeyRetriever
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*recordedqueries.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*store.standardStorageService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*alertingassistant.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*loginattemptimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*render.RenderService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*ssosettingsimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*migrations.SecretMigrationProviderImpl
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*live.GrafanaLive
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*angulardetectorsprovider.Dynamic
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*ngalert.AlertNG
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*service.UsageStats
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*pushhttp.Gateway
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*api.HTTPServer
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*garbagecollectionworker.Worker
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*licensing.Importer
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*authz.EmbeddedZanzanaService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*service.DashboardUpdater
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*licensing.Observer
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*manager.SecretsService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*service.LicenseTokenService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*licensing.RenewalService
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*service.EnterpriseProvisioningServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*alertenrichment.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*remotecache.RemoteCache
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*dualwrite.ZanzanaReconciler
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*appregistry.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.6993508+05:30 level=info msg=starting module=*auth.EnterpriseUserAuthTokenService
+t=2026-12-21T11:21:05.7017254+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7017254+05:30 msg="Starting ConnectionController" logger=provisioning-connection-controller
+logger=report t=2026-12-21T11:21:05.7022758+05:30 level=warn msg="Scheduling and sending of reports disabled, SMTP is not configured and enabled. Configure SMTP to enable."
+t=2026-12-21T11:21:05.7045036+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7045036+05:30 msg="operator is ready" logger=provisioning-jobqueue-controller operator=provisioning-job-queue
+logger=grafanaStorageLogger t=2026-12-21T11:21:05.705631+05:30 level=info msg="Storage starting"
+t=2026-12-21T11:21:05.7078562+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7078562+05:30 msg="Starting RepositoryController" logger=provisioning-repository-controller
+logger=ngalert t=2026-12-21T11:21:05.7106075+05:30 level=info msg="Primary node, alert rule evaluation enabled"
+logger=ngalert.rulesync t=2026-12-21T11:21:05.7106075+05:30 level=info msg="Starting external ruler syncer" check_interval=10s
+logger=ngalert.multiorg.alertmanager t=2026-12-21T11:21:05.7106075+05:30 level=info msg="Starting MultiOrg Alertmanager"
+logger=marketplace.licensing.renewal t=2026-12-21T11:21:05.7168395+05:30 level=info msg="Marketplace license renewal started" firstAttemptAt=2026-12-21T06:02:12.245800341Z interval=1h11m6.528960841s
+logger=http.server t=2026-12-21T11:21:05.7180303+05:30 level=info msg="HTTP Server Listen" address=127.0.0.1:3001 protocol=http subUrl= socket=
+logger=app-registry t=2026-12-21T11:21:05.7196797+05:30 level=info msg="app registry initialized"
+logger=backgroundsvcs.managerAdapter t=2026-12-21T11:21:05.7202291+05:30 level=info msg="All modules healthy"
+t=2026-12-21T11:21:05.7207507+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7207507+05:30 msg="Starting workers" logger=provisioning-connection-controller count=1
+t=2026-12-21T11:21:05.7224227+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7224227+05:30 msg="Starting workers" logger=provisioning-repository-controller count=1
+logger=ngalert.state.manager t=2026-12-21T11:21:05.7224227+05:30 level=info msg="Warming state cache for startup"
+t=2026-12-21T11:21:05.7251686+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7251686+05:30 msg="Started workers" logger=provisioning-connection-controller
+t=2026-12-21T11:21:05.7260423+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7260423+05:30 msg="Started workers" logger=provisioning-repository-controller
+t=2026-12-21T11:21:05.726599+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.726599+05:30 msg="operator is ready" logger=provisioning-connection-controller operator=provisioning-connection-controller
+t=2026-12-21T11:21:05.7271591+05:30 level=info caller=logger.go:218 time=2026-12-21T11:21:05.7271591+05:30 msg="operator is ready" logger=provisioning-repo-controller operator=provisioning-repository-controller
+logger=ngalert.state.manager t=2026-12-21T11:21:05.7350371+05:30 level=info msg="State cache has been initialized" rules=0 states=0 duration=12.6144ms
+logger=ngalert.scheduler t=2026-12-21T11:21:05.7355861+05:30 level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+logger=ngalert.scheduler t=2026-12-21T11:21:05.7361364+05:30 level=info msg=starting component=ticker first_tick=2026-12-21T11:21:10+05:30
+logger=plugins.update.checker t=2026-12-21T11:21:06.084345+05:30 level=info msg="Update check succeeded" duration=372.6685ms
+logger=plugins.update.checker t=2026-12-21T11:21:06.0854528+05:30 level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+logger=grafana.update.checker t=2026-12-21T11:21:06.0864964+05:30 level=info msg="Update check succeeded" duration=380.2961ms
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories reason=getStats t=2026-12-21T11:23:03.7161685+05:30 level=info msg="Building index using memory"
+logger=resource-search namespace=default group=provisioning.grafana.app resource=repositories t=2026-12-21T11:23:03.7195294+05:30 level=info msg="Listed documents for index" documents=map[provisioning.grafana.app/repositories:0]
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories reason=getStats t=2026-12-21T11:23:03.7216788+05:30 level=info msg="Finished building index" elapsed=3.1641ms listRV=1
+logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories reason=getStats t=2026-12-21T11:23:03.7223045+05:30 level=info msg="Storing index in cache" key="{Namespace:default Group:provisioning.grafana.app Resource:repositories}" expiration=2026-12-21T11:33:03.7223045+05:30
+logger=bleve-backend namespace=default group=playlist.grafana.app resource=playlists reason=getStats t=2026-12-21T11:23:03.7245033+05:30 level=info msg="Building index using memory"
+logger=resource-search namespace=default group=playlist.grafana.app resource=playlists t=2026-12-21T11:23:03.7263023+05:30 level=info msg="Listed documents for index" documents=map[playlist.grafana.app/playlists:0]
+logger=bleve-backend namespace=default group=playlist.grafana.app resource=playlists reason=getStats t=2026-12-21T11:23:03.728548+05:30 level=info msg="Finished building index" elapsed=3.3681ms listRV=1
+logger=bleve-backend namespace=default group=playlist.grafana.app resource=playlists reason=getStats t=2026-12-21T11:23:03.7290918+05:30 level=info msg="Storing index in cache" key="{Namespace:default Group:playlist.grafana.app Resource:playlists}" expiration=2026-12-21T11:33:03.7290918+05:30
+logger=infra.usagestats t=2026-12-21T11:23:03.7319169+05:30 level=info msg="Usage stats are ready to report"

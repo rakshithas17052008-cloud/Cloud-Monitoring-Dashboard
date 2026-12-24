@@ -1,0 +1,85 @@
+2026-12-21 10:55:23 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 10:55:25 | INFO | Started python-exporter (PID=10996) on port 8000.
+2026-12-21 10:55:25 | WARN | windows_exporter not installed yet (skipping). See docs/deployment_and_security.md.
+2026-12-21 10:55:25 | WARN | alertmanager.exe not installed yet (skipping).
+2026-12-21 10:55:25 | WARN | prometheus.exe not installed yet (skipping).
+2026-12-21 10:55:25 | WARN | grafana-server.exe not installed yet (skipping).
+2026-12-21 10:55:31 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 10:55:32 | WARN | python-exporter already listening on port 8000 - skipping duplicate start.
+2026-12-21 10:55:33 | WARN | windows_exporter not installed yet (skipping). See docs/deployment_and_security.md.
+2026-12-21 10:55:33 | WARN | alertmanager.exe not installed yet (skipping).
+2026-12-21 10:55:33 | WARN | prometheus.exe not installed yet (skipping).
+2026-12-21 10:55:33 | WARN | grafana-server.exe not installed yet (skipping).
+2026-12-21 10:55:38 | INFO | === Stopping Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 10:55:38 | INFO | Stopped python-exporter (PID=10996).
+2026-12-21 10:55:38 | INFO | All tracked monitoring processes stopped. (Persistent data in data/ preserved.)
+2026-12-21 11:05:21 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:05:23 | INFO | Started python-exporter (PID=7068) on port 8000.
+2026-12-21 11:05:24 | INFO | Started windows-exporter (PID=11244) on port 9182.
+2026-12-21 11:05:24 | INFO | Started alertmanager (PID=4504) on port 9093.
+2026-12-21 11:05:24 | INFO | Started prometheus (PID=8888) on port 9090.
+2026-12-21 11:05:24 | WARN | grafana-server.exe not installed yet (skipping).
+2026-12-21 11:05:57 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:05:59 | INFO | Started python-exporter (PID=2008) on port 8000.
+2026-12-21 11:05:59 | INFO | Started windows-exporter (PID=15316) on port 9182.
+2026-12-21 11:06:00 | INFO | Started alertmanager (PID=15484) on port 9093.
+2026-12-21 11:06:00 | INFO | Started prometheus (PID=15152) on port 9090.
+2026-12-21 11:06:00 | WARN | grafana-server.exe not installed yet (skipping).
+2026-12-21 11:06:39 | INFO | === Stopping Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:06:39 | INFO | Stopped prometheus (PID=15152).
+2026-12-21 11:06:40 | INFO | Stopped alertmanager (PID=15484).
+2026-12-21 11:06:40 | INFO | Stopped windows-exporter (PID=15316).
+2026-12-21 11:06:40 | INFO | Stopped python-exporter (PID=2008).
+2026-12-21 11:06:40 | INFO | All tracked monitoring processes stopped. (Persistent data in data/ preserved.)
+2026-12-21 11:12:37 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:12:38 | INFO | Started python-exporter (PID=6388) on port 8000.
+2026-12-21 11:12:39 | INFO | Started windows-exporter (PID=3752) on port 9182.
+2026-12-21 11:12:39 | INFO | Started alertmanager (PID=14672) on port 9093.
+2026-12-21 11:12:40 | INFO | Started prometheus (PID=9896) on port 9090.
+2026-12-21 11:12:40 | INFO | Started grafana (PID=16304) on port 3000.
+2026-12-21 11:13:26 | INFO | === Stopping Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:13:27 | INFO | Stopped grafana (PID=16304).
+2026-12-21 11:13:27 | INFO | Stopped prometheus (PID=9896).
+2026-12-21 11:13:27 | INFO | Stopped alertmanager (PID=14672).
+2026-12-21 11:13:27 | INFO | Stopped windows-exporter (PID=3752).
+2026-12-21 11:13:27 | INFO | Stopped python-exporter (PID=6388).
+2026-12-21 11:13:27 | INFO | All tracked monitoring processes stopped. (Persistent data in data/ preserved.)
+2026-12-21 11:14:03 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:14:04 | INFO | Started python-exporter (PID=1980) on port 8000.
+2026-12-21 11:14:04 | INFO | Started windows-exporter (PID=12864) on port 9182.
+2026-12-21 11:14:05 | INFO | Started alertmanager (PID=9380) on port 9093.
+2026-12-21 11:14:05 | INFO | Started prometheus (PID=7576) on port 9090.
+2026-12-21 11:14:05 | INFO | Started grafana (PID=12544) on port 3001.
+2026-12-21 11:15:09 | INFO | === Stopping Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:15:10 | INFO | Stopped grafana (PID=12544).
+2026-12-21 11:15:10 | INFO | Stopped prometheus (PID=7576).
+2026-12-21 11:15:10 | INFO | Stopped alertmanager (PID=9380).
+2026-12-21 11:15:10 | INFO | Stopped windows-exporter (PID=12864).
+2026-12-21 11:15:10 | INFO | Stopped python-exporter (PID=1980).
+2026-12-21 11:15:10 | INFO | All tracked monitoring processes stopped. (Persistent data in data/ preserved.)
+2026-12-21 11:19:40 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:19:42 | INFO | Started python-exporter (PID=15384) on port 8000.
+2026-12-21 11:19:42 | INFO | Started windows-exporter (PID=16696) on port 9182.
+2026-12-21 11:19:43 | INFO | Started alertmanager (PID=16904) on port 9093.
+2026-12-21 11:19:43 | INFO | Started prometheus (PID=9576) on port 9090.
+2026-12-21 11:19:44 | INFO | Started grafana (PID=12836) on port 3001.
+2026-12-21 11:20:51 | INFO | === Stopping Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:20:51 | INFO | Stopped grafana (PID=12836).
+2026-12-21 11:20:51 | INFO | Stopped prometheus (PID=9576).
+2026-12-21 11:20:51 | INFO | Stopped alertmanager (PID=16904).
+2026-12-21 11:20:51 | INFO | Stopped windows-exporter (PID=16696).
+2026-12-21 11:20:51 | INFO | Stopped python-exporter (PID=15384).
+2026-12-21 11:20:51 | INFO | All tracked monitoring processes stopped. (Persistent data in data/ preserved.)
+2026-12-21 11:20:53 | INFO | === Starting Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:20:55 | INFO | Started python-exporter (PID=10288) on port 8000.
+2026-12-21 11:20:55 | INFO | Started windows-exporter (PID=8100) on port 9182.
+2026-12-21 11:20:56 | INFO | Started alertmanager (PID=8960) on port 9093.
+2026-12-21 11:20:56 | INFO | Started prometheus (PID=14492) on port 9090.
+2026-12-21 11:20:57 | INFO | Started grafana (PID=6688) on port 3001.
+2026-12-21 11:23:54 | INFO | === Stopping Cloud Monitoring Dashboard (Native Windows) ===
+2026-12-21 11:23:54 | INFO | Stopped grafana (PID=6688).
+2026-12-21 11:23:54 | INFO | Stopped prometheus (PID=14492).
+2026-12-21 11:23:54 | INFO | Stopped alertmanager (PID=8960).
+2026-12-21 11:23:54 | INFO | Stopped windows-exporter (PID=8100).
+2026-12-21 11:23:54 | INFO | Stopped python-exporter (PID=10288).
+2026-12-21 11:23:54 | INFO | All tracked monitoring processes stopped. (Persistent data in data/ preserved.)

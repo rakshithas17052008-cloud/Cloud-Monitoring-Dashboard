@@ -1,0 +1,65 @@
+# Prometheus Configuration - Docker Compose Deployment
+# Monitors the custom Python exporter, Prometheus itself, Alertmanager,
+# Node Exporter (Linux/Docker), and optionally Windows Exporter running on the host.
+
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  scrape_timeout: 10s
+  external_labels:
+    environment: "local-docker"
+    project: "cloud-monitoring-dashboard"
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets:
+            - "alertmanager:9093"
+
+rule_files:
+  - "/etc/prometheus/rules/alert_rules.yml"
+
+scrape_configs:
+  - job_name: "prometheus"
+    scrape_interval: 15s
+    static_configs:
+      - targets: ["localhost:9090"]
+        labels:
+          service: "prometheus"
+
+  - job_name: "python_exporter"
+    scrape_interval: 5s
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["python-exporter:8000"]
+        labels:
+          service: "python_exporter"
+          platform: "host"
+
+  - job_name: "node_exporter"
+    scrape_interval: 15s
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["node-exporter:9100"]
+        labels:
+          service: "node_exporter"
+          platform: "linux-container"
+
+  - job_name: "alertmanager"
+    scrape_interval: 15s
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["alertmanager:9093"]
+        labels:
+          service: "alertmanager"
+
+  # Optional: Enable this job when Windows Exporter (v0.25+) is installed
+  # natively on the Windows 11 host on port 9182.
+  # - job_name: "windows_exporter"
+  #   scrape_interval: 15s
+  #   metrics_path: "/metrics"
+  #   static_configs:
+  #     - targets: ["host.docker.internal:9182"]
+  #       labels:
+  #         service: "windows_exporter"
+  #         platform: "windows-host"

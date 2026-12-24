@@ -1,0 +1,263 @@
+{
+  "id": null,
+  "uid": "cloud-monitoring-overview",
+  "title": "Cloud Monitoring Dashboard - System Overview",
+  "description": "Real-time CPU, memory, disk, network, uptime, and service availability dashboard powered by Prometheus and the custom Python exporter.",
+  "tags": ["cloud-monitoring", "prometheus", "python-exporter", "infrastructure"],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "editable": true,
+  "graphTooltip": 1,
+  "panels": [
+    {
+      "id": 1,
+      "title": "CPU Utilization",
+      "type": "gauge",
+      "gridPos": { "h": 5, "w": 4, "x": 0, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_cpu_usage_percent", "legendFormat": "CPU %" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "min": 0,
+          "max": 100,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "yellow", "value": 70 },
+              { "color": "red", "value": 85 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "RAM Utilization",
+      "type": "gauge",
+      "gridPos": { "h": 5, "w": 4, "x": 4, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_memory_usage_percent", "legendFormat": "RAM %" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "min": 0,
+          "max": 100,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "yellow", "value": 75 },
+              { "color": "red", "value": 90 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Max Disk Usage",
+      "type": "gauge",
+      "gridPos": { "h": 5, "w": 4, "x": 8, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "max(system_disk_usage_percent)", "legendFormat": "Disk %" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "min": 0,
+          "max": 100,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "yellow", "value": 80 },
+              { "color": "red", "value": 92 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "System Uptime",
+      "type": "stat",
+      "gridPos": { "h": 5, "w": 4, "x": 12, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_uptime_seconds", "legendFormat": "Uptime" }
+      ],
+      "fieldConfig": {
+        "defaults": { "unit": "s", "color": { "mode": "fixed", "fixedColor": "blue" } }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Running Processes",
+      "type": "stat",
+      "gridPos": { "h": 5, "w": 4, "x": 16, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_process_count", "legendFormat": "Processes" }
+      ],
+      "fieldConfig": {
+        "defaults": { "unit": "short", "color": { "mode": "fixed", "fixedColor": "purple" } }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Targets Healthy",
+      "type": "stat",
+      "gridPos": { "h": 5, "w": 4, "x": 20, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "(sum(up) / count(up)) * 100", "legendFormat": "Availability" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "red", "value": null },
+              { "color": "yellow", "value": 80 },
+              { "color": "green", "value": 100 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "CPU Utilization Over Time (Total & Per Core)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 5 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_cpu_usage_percent", "legendFormat": "Total CPU %" },
+        { "refId": "B", "expr": "system_cpu_core_usage_percent", "legendFormat": "{{core}}" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100 } }
+    },
+    {
+      "id": 8,
+      "title": "Memory Utilization Over Time (GiB)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 5 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_memory_used_bytes / (1024^3)", "legendFormat": "Used RAM" },
+        { "refId": "B", "expr": "system_memory_available_bytes / (1024^3)", "legendFormat": "Available RAM" },
+        { "refId": "C", "expr": "system_swap_used_bytes / (1024^3)", "legendFormat": "Swap Used" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "decgbytes", "min": 0 } }
+    },
+    {
+      "id": 9,
+      "title": "Network Traffic (Bytes/sec)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 13 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "rate(system_network_bytes_recv_total[1m])", "legendFormat": "Inbound (RX)" },
+        { "refId": "B", "expr": "rate(system_network_bytes_sent_total[1m])", "legendFormat": "Outbound (TX)" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "Bps", "min": 0 } }
+    },
+    {
+      "id": 10,
+      "title": "Disk I/O Throughput (Bytes/sec)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 13 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "rate(system_disk_read_bytes_total[1m])", "legendFormat": "Disk Read" },
+        { "refId": "B", "expr": "rate(system_disk_write_bytes_total[1m])", "legendFormat": "Disk Write" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "Bps", "min": 0 } }
+    },
+    {
+      "id": 11,
+      "title": "Disk Partition Usage (%)",
+      "type": "bargauge",
+      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 21 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "system_disk_usage_percent", "legendFormat": "{{mountpoint}} ({{fstype}})" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "min": 0,
+          "max": 100,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "green", "value": null },
+              { "color": "yellow", "value": 80 },
+              { "color": "red", "value": 92 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Monitoring Target Status (up)",
+      "type": "stat",
+      "gridPos": { "h": 7, "w": 12, "x": 12, "y": 21 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "up", "legendFormat": "{{job}} ({{instance}})" }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "mappings": [
+            { "type": "value", "options": { "0": { "text": "DOWN", "color": "red" }, "1": { "text": "UP", "color": "green" } } }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              { "color": "red", "value": null },
+              { "color": "green", "value": 1 }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Exporter Scrape Duration (ms)",
+      "type": "timeseries",
+      "gridPos": { "h": 6, "w": 12, "x": 0, "y": 28 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "exporter_scrape_duration_seconds * 1000", "legendFormat": "Collection Time (ms)" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "ms", "min": 0 } }
+    },
+    {
+      "id": 14,
+      "title": "Alerts Received (Alertmanager Webhook)",
+      "type": "timeseries",
+      "gridPos": { "h": 6, "w": 12, "x": 12, "y": 28 },
+      "datasource": { "type": "prometheus", "uid": "prometheus-main" },
+      "targets": [
+        { "refId": "A", "expr": "sum(alerts_received_total) by (severity, alertname)", "legendFormat": "{{severity}} - {{alertname}}" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "short", "min": 0 } }
+    }
+  ]
+}

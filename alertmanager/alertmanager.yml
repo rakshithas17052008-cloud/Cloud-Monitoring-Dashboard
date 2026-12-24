@@ -1,0 +1,53 @@
+# Alertmanager Configuration - Cloud Monitoring Dashboard
+# Groups, deduplicates, and routes firing/resolved alerts to receivers.
+
+global:
+  resolve_timeout: 5m
+
+route:
+  group_by: ["alertname", "severity", "category"]
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 3h
+  receiver: "local-webhook"
+  routes:
+    - matchers:
+        - severity="critical"
+      receiver: "critical-webhook"
+      group_wait: 5s
+      repeat_interval: 30m
+
+    - matchers:
+        - severity="warning"
+      receiver: "local-webhook"
+      group_wait: 30s
+      repeat_interval: 2h
+
+receivers:
+  - name: "local-webhook"
+    webhook_configs:
+      - url: "http://python-exporter:8000/alerts/webhook"
+        send_resolved: true
+
+  - name: "critical-webhook"
+    webhook_configs:
+      - url: "http://python-exporter:8000/alerts/webhook"
+        send_resolved: true
+
+  # Optional SMTP email receiver (uncomment and supply real credentials in production)
+  # - name: "email-ops"
+  #   email_configs:
+  #     - to: "ops@example.com"
+  #       from: "alerts@example.com"
+  #       smarthost: "smtp.example.com:587"
+  #       auth_username: "alerts@example.com"
+  #       auth_password: "change_me"
+  #       send_resolved: true
+
+inhibit_rules:
+  # Suppress warning alerts if a critical alert of the same category is already firing
+  - source_matchers:
+      - severity="critical"
+    target_matchers:
+      - severity="warning"
+    equal: ["instance", "category"]

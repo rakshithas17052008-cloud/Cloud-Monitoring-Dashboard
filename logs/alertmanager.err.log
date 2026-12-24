@@ -1,0 +1,8 @@
+time=2026-12-21T11:20:56.586+05:30 level=INFO source=app.go:191 msg="Starting Alertmanager" version="(version=0.35.1, branch=HEAD, revision=cc2a702d3833dcdb115465827b2820cdef8a0a38)"
+time=2026-12-21T11:20:56.589+05:30 level=INFO source=app.go:193 msg="Build context" build_context="(go=go1.27.4, platform=windows/amd64, user=root@1a07e356a081, date=20261124-22:18:48, tags=unknown)"
+time=2026-12-21T11:20:56.632+05:30 level=INFO source=cluster.go:192 msg="setting advertise address explicitly" component=cluster addr=172.25.128.129 port=9094
+time=2026-12-21T11:20:56.641+05:30 level=INFO source=cluster.go:682 msg="Waiting for gossip to settle..." component=cluster interval=2s
+time=2026-12-21T11:20:56.695+05:30 level=INFO source=tls_config.go:395 msg="Listening on" address=127.0.0.1:9093
+time=2026-12-21T11:20:56.695+05:30 level=INFO source=tls_config.go:398 msg="TLS is disabled." http2=false address=127.0.0.1:9093
+time=2026-12-21T11:20:58.641+05:30 level=INFO source=cluster.go:707 msg="gossip not settled" component=cluster polls=0 before=0 now=1 elapsed=2.0001566s
+time=2026-12-21T11:21:06.645+05:30 level=INFO source=cluster.go:699 msg="gossip settled; proceeding" component=cluster elapsed=10.0037008s

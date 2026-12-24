@@ -1,0 +1,99 @@
+# Prometheus Alerting Rules for Cloud Monitoring Dashboard
+# Evaluates CPU, memory, disk, target availability, and exporter health.
+
+groups:
+  - name: service_availability
+    interval: 15s
+    rules:
+      - alert: TargetDown
+        expr: up == 0
+        for: 30s
+        labels:
+          severity: critical
+          category: availability
+        annotations:
+          summary: "Monitoring target {{ $labels.job }} ({{ $labels.instance }}) is down"
+          description: "Prometheus has been unable to scrape {{ $labels.instance }} for more than 30 seconds."
+
+      - alert: PythonExporterUnhealthy
+        expr: exporter_up == 0
+        for: 30s
+        labels:
+          severity: critical
+          category: availability
+        annotations:
+          summary: "Custom Python exporter reports unhealthy state"
+          description: "The exporter_up metric on {{ $labels.instance }} has been 0 for over 30 seconds."
+
+      - alert: HighScrapeErrors
+        expr: increase(exporter_scrape_errors_total[5m]) > 3
+        for: 1m
+        labels:
+          severity: warning
+          category: exporter
+        annotations:
+          summary: "Repeated metric collection errors on {{ $labels.instance }}"
+          description: "More than 3 scrape errors occurred within the last 5 minutes."
+
+  - name: resource_utilization
+    interval: 15s
+    rules:
+      - alert: HighCPUUsageWarning
+        expr: system_cpu_usage_percent > 80
+        for: 2m
+        labels:
+          severity: warning
+          category: compute
+        annotations:
+          summary: "High CPU usage on {{ $labels.instance }} ({{ $value | printf \"%.1f\" }}%)"
+          description: "CPU utilization has exceeded 80% for more than 2 minutes."
+
+      - alert: HighCPUUsageCritical
+        expr: system_cpu_usage_percent > 95
+        for: 1m
+        labels:
+          severity: critical
+          category: compute
+        annotations:
+          summary: "Critical CPU usage on {{ $labels.instance }} ({{ $value | printf \"%.1f\" }}%)"
+          description: "CPU utilization has exceeded 95% for more than 1 minute."
+
+      - alert: HighMemoryUsageWarning
+        expr: system_memory_usage_percent > 85
+        for: 2m
+        labels:
+          severity: warning
+          category: memory
+        annotations:
+          summary: "High RAM usage on {{ $labels.instance }} ({{ $value | printf \"%.1f\" }}%)"
+          description: "Physical memory usage has exceeded 85% for more than 2 minutes."
+
+      - alert: HighMemoryUsageCritical
+        expr: system_memory_usage_percent > 95
+        for: 1m
+        labels:
+          severity: critical
+          category: memory
+        annotations:
+          summary: "Critical RAM usage on {{ $labels.instance }} ({{ $value | printf \"%.1f\" }}%)"
+          description: "Physical memory usage has exceeded 95% for more than 1 minute."
+
+      - alert: LowDiskSpaceWarning
+        expr: system_disk_usage_percent > 85
+        for: 5m
+        labels:
+          severity: warning
+          category: storage
+        annotations:
+          summary: "Low disk space on {{ $labels.mountpoint }} ({{ $value | printf \"%.1f\" }}% used)"
+          description: "Disk partition {{ $labels.mountpoint }} on {{ $labels.instance }} has exceeded 85% capacity."
+
+      - alert: LowDiskSpaceCritical
+        expr: system_disk_usage_percent > 95
+        for: 2m
+        labels:
+          severity: critical
+          category: storage
+        annotations:
+          summary: "Critical disk space on {{ $labels.mountpoint }} ({{ $value | printf \"%.1f\" }}% used)"
+          description: "Disk partition {{ $labels.mountpoint }} on {{ $labels.instance }} has exceeded 95% capacity."
